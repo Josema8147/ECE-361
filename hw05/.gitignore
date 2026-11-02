@@ -1,0 +1,37 @@
+
+# Compiled executables
+lock
+tests/test_lock
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Static and shared libraries
+*.a
+*.so
+*.dylib
+*.dll
+
+# Debugging files
+*.dSYM/
+core
+core.*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log
