@@ -1,0 +1,10 @@
+
+# Scenario 2: Different sensor readings and switch combinations
+
+start 2026-10-06T09:30:00
+
+# tick  temp   humidity  switches
+0      91.0   40.0      0x0
+1      91.0   40.0      0x8
+3      15.2   60.0      0xA
+4      15.2   60.0      0x2

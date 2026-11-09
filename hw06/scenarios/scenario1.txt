@@ -1,0 +1,9 @@
+
+# Scenario 1: Basic switch presses and releases
+
+start 2026-10-06T08:00:00
+
+# tick  temp   humidity  switches
+0      21.5   40.0      0x1
+2      22.0   42.0      0x3
+4      22.0   42.0      0x0
