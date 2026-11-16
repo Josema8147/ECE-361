@@ -1,0 +1,24 @@
+
+# Compiled executables
+*.exe
+*.o
+*.out.exe
+
+# Temporary regression test output
+actual.out
+
+# Debugging files
+*.log
+*.tmp
+*.stackdump
+
+# Memory sanitizer output
+asan.log
+ubsan.log
+
+# VS Code workspace settings
+.vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
