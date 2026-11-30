@@ -1,4 +1,2 @@
-For the extra thanksgiving homework I chose an AVL order-statistic tree to balance speed and memory usage. It uses one allocation per
-guest and supports finding and 
-removing guests in O(log n) time, sacrificing some memory compared with linked lists to avoid their potentially quadratic running 
-time.
+I chose an AVL order-statistic tree to balance speed and memory usage. The initial tree is built in O(n) time, and subtree sizes 
+allow guests to be found and removed in O(log n) time, using more memory than a linked list in exchange for faster execution.
