@@ -1,0 +1,35 @@
+
+# Compiled controller executables
+/fermenter
+/fermenter_san
+
+# Compiled unit test executables
+/tests/test_sensor
+/tests/test_status
+/tests/test_fsm
+/tests/test_store
+/tests/test_aux
+/tests/test_report
+/tests/test_clock
+/tests/test_fsm_actions
+/tests/core
+/tests/*_san
+
+# Compiled object files and executables
+*.o
+*.exe
+*.out
+
+# Generated scenario output
+/scenarios/*.actual
+
+# Debugging files
+*.log
+*.d
+*.core
+vgcore.*
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

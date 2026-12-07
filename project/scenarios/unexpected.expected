@@ -1,0 +1,48 @@
+2026-10-06 08:00:00 state=IDLE temp=25.0 rh=60.0 leds=0x0 status=0x00000000
+2026-10-06 08:00:01 state=IDLE temp=25.0 rh=60.0 leds=0x0 status=0x00000000
+2026-10-06 08:00:02 state=IDLE temp=25.0 rh=60.0 leds=0x0 status=0x00000000
+2026-10-06 08:00:03 state=IDLE temp=25.0 rh=60.0 leds=0x0 status=0x00000000
+2026-10-06 08:00:04 state=PITCH temp=25.0 rh=60.0 leds=0x2 status=0x00000011
+2026-10-06 08:00:05 state=PITCH temp=25.0 rh=60.0 leds=0x2 status=0x00000011
+2026-10-06 08:00:06 state=PITCH temp=25.0 rh=60.0 leds=0x2 status=0x00000011
+2026-10-06 08:00:07 state=PITCH temp=25.0 rh=60.0 leds=0x2 status=0x00000011
+2026-10-06 08:00:08 state=PITCH temp=25.0 rh=60.0 leds=0x2 status=0x00000011
+2026-10-06 08:00:09 state=PITCH temp=22.0 rh=60.0 leds=0x0 status=0x00000001
+2026-10-06 08:00:10 state=PITCH temp=22.0 rh=60.0 leds=0x0 status=0x00000001
+2026-10-06 08:00:11 state=ACTIVE temp=22.0 rh=60.0 leds=0x2 status=0x00000032
+2026-10-06 08:00:12 state=ACTIVE temp=19.0 rh=60.0 leds=0x0 status=0x00000022
+2026-10-06 08:00:13 state=ACTIVE temp=19.0 rh=60.0 leds=0x0 status=0x00000022
+2026-10-06 08:00:14 state=CRASH_COOL temp=19.0 rh=60.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:15 state=CRASH_COOL temp=10.0 rh=60.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:16 state=CRASH_COOL temp=10.0 rh=60.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:17 state=CRASH_COOL temp=10.0 rh=60.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:18 state=CONDITION temp=2.0 rh=60.0 leds=0x0 status=0x00000024
+2026-10-06 08:00:19 state=CONDITION temp=2.0 rh=60.0 leds=0x0 status=0x00000024
+2026-10-06 08:00:20 state=CONDITION temp=2.0 rh=60.0 leds=0x0 status=0x00000024
+2026-10-06 08:00:21 state=CONDITION temp=2.0 rh=60.0 leds=0x0 status=0x00000024
+2026-10-06 08:00:22 state=IDLE temp=2.0 rh=60.0 leds=0x0 status=0x00000000
+2026-10-06 08:00:23 state=PITCH temp=25.0 rh=60.0 leds=0x2 status=0x00000011
+2026-10-06 08:00:24 state=IDLE temp=25.0 rh=60.0 leds=0x0 status=0x00000000
+2026-10-06 08:00:25 state=PITCH temp=22.0 rh=60.0 leds=0x0 status=0x00000001
+2026-10-06 08:00:26 state=ACTIVE temp=22.0 rh=60.0 leds=0x2 status=0x00000032
+2026-10-06 08:00:27 state=IDLE temp=19.0 rh=60.0 leds=0x0 status=0x00000000
+2026-10-06 08:00:28 state=PITCH temp=22.0 rh=60.0 leds=0x0 status=0x00000001
+2026-10-06 08:00:29 state=ACTIVE temp=22.0 rh=60.0 leds=0x2 status=0x00000032
+2026-10-06 08:00:30 state=CRASH_COOL temp=19.0 rh=60.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:31 state=IDLE temp=10.0 rh=60.0 leds=0x0 status=0x00000000
+2026-10-06 08:00:32 state=IDLE temp=10.0 rh=60.0 leds=0x0 status=0x00000000
+Phase history (newest first):
+tick=31 CRASH_COOL -> IDLE
+tick=30 ACTIVE -> CRASH_COOL
+tick=29 PITCH -> ACTIVE
+tick=28 IDLE -> PITCH
+tick=27 ACTIVE -> IDLE
+tick=26 PITCH -> ACTIVE
+tick=25 IDLE -> PITCH
+tick=24 PITCH -> IDLE
+tick=23 IDLE -> PITCH
+tick=22 CONDITION -> IDLE
+tick=18 CRASH_COOL -> CONDITION
+tick=14 ACTIVE -> CRASH_COOL
+tick=11 PITCH -> ACTIVE
+tick=4 IDLE -> PITCH

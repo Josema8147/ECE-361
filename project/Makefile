@@ -84,20 +84,35 @@ scenario-test: $(TARGET)
 	diff -u scenarios/normal.expected scenarios/normal.actual
 	./$(TARGET) scenarios/normal.txt --report 1791273604 1791273608 > scenarios/normal_report.actual
 	diff -u scenarios/normal_report.expected scenarios/normal_report.actual
+	./$(TARGET) scenarios/growth.txt > scenarios/growth.actual
+	diff -u scenarios/growth.expected scenarios/growth.actual
+	./$(TARGET) scenarios/thresholds.txt > scenarios/thresholds.actual
+	diff -u scenarios/thresholds.expected scenarios/thresholds.actual
+	./$(TARGET) scenarios/rule3.txt > scenarios/rule3.actual
+	diff -u scenarios/rule3.expected scenarios/rule3.actual
+	./$(TARGET) scenarios/unexpected.txt > scenarios/unexpected.actual
+	diff -u scenarios/unexpected.expected scenarios/unexpected.actual
+	./$(TARGET) scenarios/report.txt --report 1791273600 1791273639 > scenarios/report_full.actual
+	diff -u scenarios/report_full.expected scenarios/report_full.actual
+	./$(TARGET) scenarios/report.txt --report 1791273618 1791273622 > scenarios/report_partial.actual
+	diff -u scenarios/report_partial.expected scenarios/report_partial.actual
+	./$(TARGET) scenarios/report.txt --report 1791273635 1791273635 > scenarios/report_single.actual
+	diff -u scenarios/report_single.expected scenarios/report_single.actual
+	./$(TARGET) scenarios/report.txt --report 1791273590 1791273599 > scenarios/report_before.actual
+	diff -u scenarios/report_empty.expected scenarios/report_before.actual
+	./$(TARGET) scenarios/report.txt --report 1791273640 1791273650 > scenarios/report_after.actual
+	diff -u scenarios/report_empty.expected scenarios/report_after.actual
+	./$(TARGET) scenarios/report.txt --report 1791273620 1791273610 > scenarios/report_reversed.actual
+	diff -u scenarios/report_empty.expected scenarios/report_reversed.actual
+	./$(TARGET) scenarios/midnight.txt > scenarios/midnight.actual
+	diff -u scenarios/midnight.expected scenarios/midnight.actual
+	./$(TARGET) scenarios/midnight.txt --report 1803859198 1803859201 > scenarios/midnight_report.actual
+	diff -u scenarios/midnight_report.expected scenarios/midnight_report.actual
 	@echo "Scenario regression tests passed"
 
-# Executes all standalone and scenario tests
-test: $(TARGET) $(TESTS) tests/core
-	@set -e; \
-	for t in $(TESTS); do \
-	    echo ""; \
-	    echo "Running $$t"; \
-	    ./$$t; \
-	done
-	$(MAKE) core-test
-	$(MAKE) scenario-test
-	@echo ""
-	@echo "All test suites passed"
+# Execute unit tests and scenario regression tests.
+test: $(TARGET) $(TESTS)
+	bash tests/run_tests.sh
 
 # Rebuilds and tests with sanitizers enabled
 sanitize:

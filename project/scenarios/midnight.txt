@@ -1,0 +1,23 @@
+start 1803859180
+
+# Prepare the fermenter before midnight
+0 25.0 60.0 0x0
+1 25.0 60.0 0x1
+2 22.0 60.0 0x0
+3 22.0 60.0 0x2
+4 19.0 60.0 0x0
+
+# Maintain active fermentation across midnight
+18 18.0 61.0 0x0
+19 18.5 61.0 0x0
+20 18.8 61.0 0x0
+21 19.0 61.0 0x0
+
+# Start crash cooling after midnight
+22 19.0 62.0 0x4
+23 10.0 62.0 0x0
+24 2.0 62.0 0x0
+
+# Empty the fermenter
+25 2.0 62.0 0x8
+26 2.0 62.0 0x0

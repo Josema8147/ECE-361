@@ -91,6 +91,10 @@ int main(void)
     test_reading(base, 25.0f, 100.0f,
                  25.0f, 100.0f, timestamp);
 
+    /* Test temperature conversion at 100 degrees Celsius. */
+    test_reading(base, 100.0f, 50.0f,
+             100.0f, 50.0f, timestamp);
+
     /* Test rounding down to one decimal place. */
     test_reading(base, 19.24f, 60.24f,
                  19.2f, 60.2f, timestamp);

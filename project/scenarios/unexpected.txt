@@ -1,0 +1,52 @@
+start 1791273600
+
+# Unexpected switches in IDLE
+0 25.0 60.0 0x0
+1 25.0 60.0 0x2
+2 25.0 60.0 0x4
+3 25.0 60.0 0x8
+4 25.0 60.0 0x1
+
+# Unexpected switches in PITCH
+5 25.0 60.0 0x0
+6 25.0 60.0 0x1
+7 25.0 60.0 0x4
+8 25.0 60.0 0x2
+
+# Hold yeast switch while temperature decreases
+9 22.0 60.0 0x2
+10 22.0 60.0 0x0
+11 22.0 60.0 0x2
+
+# Unexpected switches in ACTIVE
+12 19.0 60.0 0x1
+13 19.0 60.0 0x2
+14 19.0 60.0 0x4
+
+# Unexpected switches in CRASH_COOL
+15 10.0 60.0 0x1
+16 10.0 60.0 0x2
+17 10.0 60.0 0x4
+18 2.0 60.0 0x0
+
+# Unexpected switches in CONDITION
+19 2.0 60.0 0x1
+20 2.0 60.0 0x2
+21 2.0 60.0 0x4
+22 2.0 60.0 0x8
+
+# Verify EMPTY during PITCH
+23 25.0 60.0 0x1
+24 25.0 60.0 0x8
+
+# Verify EMPTY during ACTIVE
+25 22.0 60.0 0x1
+26 22.0 60.0 0x2
+27 19.0 60.0 0x8
+
+# Verify EMPTY during CRASH_COOL
+28 22.0 60.0 0x1
+29 22.0 60.0 0x2
+30 19.0 60.0 0x4
+31 10.0 60.0 0x8
+32 10.0 60.0 0x0
